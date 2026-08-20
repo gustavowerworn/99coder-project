@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/06/03 16:38:52.000.513,=C:\Users\Estudante\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/26 15:32:13.000.620,=C:\Users\Estudante\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/28 10:58:10.000.890,=C:\Users\Estudante\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/28 11:23:19.000.422,D:\fontes trabalho mobile\UnitLogin.fmx=C:\Users\Estudante\Documents\Embarcadero\Studio\Projects\Unit1.fmx</Transaction>
+    <Transaction>2026/05/28 11:23:19.000.422,D:\fontes trabalho mobile\UnitLogin.pas=C:\Users\Estudante\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/28 11:23:46.000.262,D:\fontes trabalho mobile\Money.dproj=C:\Users\Estudante\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/06/18 11:48:31.000.557,=D:\fontes trabalho mobile\units\u99Permissions.pas</Transaction>
+    <Transaction>2026/06/24 10:50:39.000.598,=D:\fontes trabalho mobile\Unit2.pas</Transaction>
+    <Transaction>2026/06/24 10:53:45.000.849,=D:\fontes trabalho mobile\Unit2.pas</Transaction>
+    <Transaction>2026/06/24 10:55:45.000.783,D:\fontes trabalho mobile\UnitPrincipal.fmx=D:\fontes trabalho mobile\Unit2.fmx</Transaction>
+    <Transaction>2026/06/24 10:55:45.000.783,D:\fontes trabalho mobile\UnitPrincipal.pas=D:\fontes trabalho mobile\Unit2.pas</Transaction>
+    <Transaction>2026/06/24 11:14:05.000.843,=D:\fontes trabalho mobile\units\u99Permissions_teste_gemini_funcionou.pas</Transaction>
+    <Transaction>2026/06/24 11:14:32.000.246,D:\fontes trabalho mobile\units\u99Permissions.pas=</Transaction>
+    <Transaction>2026/06/24 11:16:17.000.247,=D:\fontes trabalho mobile\units\u99Permissions.pas</Transaction>
+    <Transaction>2026/06/24 11:17:30.000.007,D:\fontes trabalho mobile\units\u99Permissions_teste_gemini_funcionou.pas=</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile Android="emulator-5566" Android64="emulator-5566"/>
+	</ActiveMobileDevice>
+</BorlandProject>

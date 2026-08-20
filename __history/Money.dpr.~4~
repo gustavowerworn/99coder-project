@@ -1,0 +1,17 @@
+program Money;
+
+uses
+  System.StartUpCopy,
+  FMX.Forms,
+  UnitLogin in 'UnitLogin.pas' {Form1},
+  u99Permissions in 'units\u99Permissions.pas',
+  UnitPrincipal in 'UnitPrincipal.pas' {Form2};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.CreateForm(TFrmlogin, Frmlogin);
+  Application.CreateForm(TForm2, Form2);
+  Application.Run;
+end.
